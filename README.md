@@ -59,7 +59,7 @@ To prevent generative backgrounds from shifting mid-scene, I generated **3 empty
 
 | `@LivingRoom` | `@Hallway` | `@DiningArea` |
 | :---: | :---: | :---: |
-| <img src="set-design/sets/livingroom.jpg" width="200"/> | <img src="set-design/sets/hallway.jpg" width="200"/> | <img src="set-design/sets/diningarea.jpg" width="200"/> |
+| <img src="set-design/sets/livingroom.jpg" width="200"/> | <img src="set-design/sets/hallway.jpg" width="200"/> | <img src="set-design/sets/diningroom.jpg" width="200"/> |
 | *Main Stage (Ep. 1 & 2)* | *Standoffs (Ep. 2 & 3)* | *Chaos Zone (Ep. 2)* |
 
 
