@@ -2,7 +2,7 @@
 
 **A serialized 9:16 vertical comedy-drama powered by generative video, synthetic asset consistency, and multi-tool audio engineering.**
 
-📺 **Watch the Full 3-Episode Arc:** [TikTok (@sonjawakesho)](https://tiktok.com)  
+📺 **Watch the Full 3-Episode Arc:** [TikTok (@mercykatini)](https://tiktok.com)  
 🛠️ **Tech Stack:** Google Flow (Veo 3.1 + Imagen), ElevenLabs, CapCut
 
 ---
