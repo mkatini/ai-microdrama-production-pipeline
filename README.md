@@ -2,23 +2,31 @@
 
 **A serialized 9:16 vertical comedy-drama powered by generative video, synthetic asset consistency, and multi-tool audio engineering.**
 
-📺 **Watch the Series:** [[TikTok (@mercykatini)](https://tiktok.com) ]) 
+📺 **Watch the Full 3-Episode Arc:** [TikTok (@sonjawakesho)](https://tiktok.com)  
 🛠️ **Tech Stack:** Google Flow (Veo 3.1 + Imagen), ElevenLabs, CapCut
 
 ---
 
 ## 🎯 Project Overview
-*The Compound* translates the real-life dynamics of a 10-cat household—turf wars over sunbeams, midnight zoomies, and aristocratic rivalries—into a high-stakes telenovela microdrama built for TikTok and YouTube Shorts.
+*The Compound* translates the real-life dynamics of a 10-cat household—turf wars over sunbeams, midnight zoomies, and aristocratic hallway standoffs—into a high-stakes telenovela microdrama built for TikTok and YouTube Shorts.
 
-Rather than relying on one-off prompts, this repository documents a **repeatable production architecture** designed to maintain character identity, spatial continuity, and comedic pacing across short-form AI video generations.
+Rather than relying on one-off prompts, this repository documents an **end-to-end creative engineering workflow** designed to maintain character identity, architectural scale, spatial continuity, and comedic timing across short-form AI video generations.
+
+---
+
+## 🎬 Episode Index
+
+1. **Episode 1: *The Velvet Throne*** — Alpha boss Tchalla oversees the compound while diva Zoya stages a hostile takeover of innocent Klaus's sunbeam.
+2. **Episode 2: *The Shoulder Heist*** — Shinobi drops his "clueless" act and uses chaotic Maximilian and dramatic Miyu as a distraction to claim the human's shoulder.
+3. **Episode 3: *Honor Among Aristocats*** — Aloof tuxedo Louie faces off against enforcer Pepper Jack in the hallway until suave protector Shadow intervenes.
 
 ---
 
 ## 🏗️ System Architecture & Asset Management
 
-### 1. Synthetic Cast Bible (`cast-bible/`)
+### 1. Synthetic Cast Bible (`cast-bible/characters.md`)
 To protect real-world privacy while keeping 10 distinct feline personalities visually consistent across episodes, I generated **10 synthetic Hero Character Portraits** saved as reusable Ingredients:
-* **Tchalla** *(Solid Black, Green Eyes)* — The stoic compound alpha / mob boss
+* **Tchalla** *(Solid Black, Green Eyes)* — Stoic compound alpha / mob boss
 * **Maximilian** *(Ginger Tabby, Amber Eyes)* — Chaotic wildcard
 * **Louie** *(Tuxedo, Green Eyes)* — Aloof aristocrat
 * **Zoya** *(Creamy Caramel Ginger)* — Spoiled telenovela diva
@@ -29,19 +37,20 @@ To protect real-world privacy while keeping 10 distinct feline personalities vis
 * **Miyu** *(Tricolored Calico)* — Theatrical drama queen
 * **Chloe** *(Short-Haired Grey)* — Shy, observant sweetheart
 
-### 2. Spatial Continuity & Set Design (`set-design/`)
-To prevent generative environments from shifting mid-scene, I created **3 empty architectural Set Ingredients** (`@LivingRoom`, `@Hallway`, `@DiningArea`).
-* **Constraint Management:** Because Google Flow caps attachments at **3 Ingredients per generation**, every shot is budgeted as `2 Cats + 1 Set` or `1 Cat + 1 Set` to prevent fur-pattern bleeding between similar coats (e.g., Zoya vs. Klaus; Tchalla vs. Shinobi).
+### 2. Spatial Continuity & Set Design (`set-design/environments.md`)
+To prevent generative backgrounds from shifting mid-scene, I generated **3 empty architectural Set Ingredients** (`@LivingRoom`, `@Hallway`, `@DiningArea`).
+* **Ingredient Budgeting:** Because Google Flow caps attachments at **3 Ingredients per generation**, every clip is budgeted as `2 Cats + 1 Set` or `1 Cat + 1 Set` to prevent fur-pattern bleeding between similar coats (e.g., Zoya vs. Klaus; Tchalla vs. Shinobi).
 
 ---
 
 ## 🧪 Iterative Production Log (Challenges & Engineering Fixes)
 
-| Iteration | Challenge Encountered | Root Cause | Solution Implemented |
+| Episode | Challenge Encountered | Root Cause | Engineering Solution |
 | :--- | :--- | :--- | :--- |
-| **Ep. 1: *The Velvet Throne*** | Multi-speaker dialogue cut off mid-sentence; accents sounded generic. | 8-second Veo clip limits truncate back-and-forth speech; text-nudged voices default to flat tones. | Decoupled audio from video generation; moved to **1 speaker per clip** and generated distinct character voices externally in ElevenLabs. |
-| **Ep. 1 & 2** | Abrupt scene transitions and unfinished physical actions (e.g., jumping/curling). | Packing entrance + action + reaction into a single 6s prompt rushed motion curves. | Introduced **Bridge Clips**, **Match-on-Action** setups, and Flow's **Extend** feature with silent room-tone prompts. |
-| **Ep. 2: *The Shoulder Heist*** | Voiceover felt disconnected from closed-mouth feline visuals. | Silent video clips lacked acoustic framing to signal internal thoughts vs. spoken lip-sync. | **Ep. 3 Target Fix:** Framing dialogue explicitly as **Inner Monologue** (subtle vocal reverb + tight eye/ear micro-expression prompts) and testing dedicated lip-sync pass on hero reaction lines. |
+| **Ep. 1: *The Velvet Throne*** | Multi-speaker dialogue cut off mid-sentence; accents sounded generic. | 8-second Veo limits truncate back-and-forth speech; text-nudged voices default to flat tones. | Decoupled audio from video generation; moved to **silent physical performance prompts** (`1 speaker per clip`) and generated distinct accents in ElevenLabs. |
+| **Ep. 1 & 2** | Abrupt cuts and unfinished animal actions (jumping/curling mid-frame). | Cramming entrance + action + reaction into a single 6s prompt rushed motion curves. | Introduced **Bridge Clips** (e.g., hallway-to-sofa tracking), **Match-on-Action** setups, and Flow's **Extend** tool with silent room-tone prompts. |
+| **Ep. 2: *The Shoulder Heist*** | Voiceover felt disconnected from closed-mouth feline visuals. | Silent video clips lacked acoustic framing to signal internal thoughts vs. spoken lip-sync. | Upgraded Ep. 3 prompts to emphasize **eye/ear micro-expressions** (slow blinks, flattened ears, narrowed glares) paired with subtle **10–15% vocal reverb** in CapCut to frame lines as **telepathic inner monologue**. |
+| **Ep. 3: *Honor Among Aristocats*** | Cats initially rendered at human-scale proportions inside hallway shots. | Human cinema terms (`"over-the-shoulder"`) biased Veo's spatial scaling upward. | Replaced human framing terms with **floor-level camera cues** (`"inches above wooden floorboards"`) and **architectural scale anchors** (`"baseboards"`, `"bottom of doorway"`, `"small domestic cat"`). |
 
 ---
 
@@ -49,17 +58,17 @@ To prevent generative environments from shifting mid-scene, I created **3 empty 
 ```text
 ├── README.md
 ├── cast-bible/
-│   └── characters.md        # Hero portrait prompts & vocal direction
+│   └── characters.md        # All 10 Hero Portrait prompts & vocal direction
 ├── set-design/
-│   └── environments.md      # Empty architectural set prompts
+│   └── environments.md      # Empty architectural set prompts (@LivingRoom, @Hallway, @DiningArea)
 └── episodes/
     ├── ep01-velvet-throne/  # Script, Veo prompts & Extend logs
     ├── ep02-shoulder-heist/ # Revised script, bridge scenes & timing notes
-    └── ep03-aristocats/     # Inner-monologue refined pipeline
+    └── ep03-aristocats/     # Scale-anchored & inner-monologue refined pipeline
 ```
 
 ---
 
 ## 🚀 Key Takeaways
-* **Treat AI tools like a modular film crew:** Use image models for casting and set design, video models purely for physical cinematography, and dedicated audio tools for voice acting.
-* **Prompt for micro-expressions, not scripts:** Directing ear twitches, narrowed eyes, and head tilts sells comedy far better than forcing animals to move their mouths.
+* **Modular AI Pipeline:** Separating casting/set design (Imagen), physical cinematography (Veo 3.1), and voice acting (ElevenLabs + CapCut) produces far higher consistency than relying on a single prompt-to-video pass.
+* **Prompt for Physical Scale & Micro-Expressions:** Animals in generative video require explicit environmental rulers (baseboards, floorboards) and subtle eye/ear acting cues rather than human framing terms.
