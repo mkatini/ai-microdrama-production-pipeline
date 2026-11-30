@@ -37,11 +37,31 @@ To protect real-world privacy while keeping 10 distinct feline personalities vis
 * **Miyu** *(Tricolored Calico)* — Theatrical drama queen
 * **Chloe** *(Short-Haired Grey)* — Shy, observant sweetheart
 
+### 🎭 The Cast (Synthetic Hero Portraits)
+
+| Tchalla | Maximilian | Louie | Zoya | Klaus |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="cast-bible/portraits/tchalla.png" width="140"/> | <img src="cast-bible/portraits/maximilian.png" width="140"/> | <img src="cast-bible/portraits/louie.png" width="140"/> | <img src="cast-bible/portraits/zoya.png" width="140"/> | <img src="cast-bible/portraits/klaus.png" width="140"/> |
+| *The Compound Alpha* | *Chaotic Ginger Baby* | *Aloof Aristocrat* | *Spoiled Diva Bully* | *Innocent Gentleman* |
+
+| Pepper Jack | Shadow | Shinobi | Miyu | Chloe |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="cast-bible/portraits/pepperjack.png" width="140"/> | <img src="cast-bible/portraits/shadow.png" width="140"/> | <img src="cast-bible/portraits/shinobi.png" width="140"/> | <img src="cast-bible/portraits/miyu.png" width="140"/> | <img src="cast-bible/portraits/chloe.png" width="140"/> |
+| *Stoic Beta Enforcer* | *Suave Protector* | *Secret Mastermind* | *Theatrical Drama Queen* | *Shy Sweetheart* |
+
 ### 2. Spatial Continuity & Set Design (`set-design/environments.md`)
 To prevent generative backgrounds from shifting mid-scene, I generated **3 empty architectural Set Ingredients** (`@LivingRoom`, `@Hallway`, `@DiningArea`).
 * **Ingredient Budgeting:** Because Google Flow caps attachments at **3 Ingredients per generation**, every clip is budgeted as `2 Cats + 1 Set` or `1 Cat + 1 Set` to prevent fur-pattern bleeding between similar coats (e.g., Zoya vs. Klaus; Tchalla vs. Shinobi).
 
 ---
+
+### 🏛️ The Sets (`@Set` Ingredients)
+
+| `@LivingRoom` | `@Hallway` | `@DiningArea` |
+| :---: | :---: | :---: |
+| <img src="set-design/sets/livingroom.png" width="200"/> | <img src="set-design/sets/hallway.png" width="200"/> | <img src="set-design/sets/diningarea.png" width="200"/> |
+| *Main Stage (Ep. 1 & 2)* | *Standoffs (Ep. 2 & 3)* | *Chaos Zone (Ep. 2)* |
+
 
 ## 🧪 Iterative Production Log (Challenges & Engineering Fixes)
 
