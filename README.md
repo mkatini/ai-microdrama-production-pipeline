@@ -41,12 +41,12 @@ To protect real-world privacy while keeping 10 distinct feline personalities vis
 
 | Tchalla | Maximilian | Louie | Zoya | Klaus |
 | :---: | :---: | :---: | :---: | :---: |
-| <img src="cast-bible/portraits/tchalla.png" width="140"/> | <img src="cast-bible/portraits/maximilian.png" width="140"/> | <img src="cast-bible/portraits/louie.png" width="140"/> | <img src="cast-bible/portraits/zoya.png" width="140"/> | <img src="cast-bible/portraits/klaus.png" width="140"/> |
+| <img src="cast-bible/portraits/tchalla.jpg" width="140"/> | <img src="cast-bible/portraits/maximilian.jpg" width="140"/> | <img src="cast-bible/portraits/louie.jpg" width="140"/> | <img src="cast-bible/portraits/zoya.jpg" width="140"/> | <img src="cast-bible/portraits/klaus.jpg" width="140"/> |
 | *The Compound Alpha* | *Chaotic Ginger Baby* | *Aloof Aristocrat* | *Spoiled Diva Bully* | *Innocent Gentleman* |
 
 | Pepper Jack | Shadow | Shinobi | Miyu | Chloe |
 | :---: | :---: | :---: | :---: | :---: |
-| <img src="cast-bible/portraits/pepperjack.png" width="140"/> | <img src="cast-bible/portraits/shadow.png" width="140"/> | <img src="cast-bible/portraits/shinobi.png" width="140"/> | <img src="cast-bible/portraits/miyu.png" width="140"/> | <img src="cast-bible/portraits/chloe.png" width="140"/> |
+| <img src="cast-bible/portraits/pepperjack.jpg" width="140"/> | <img src="cast-bible/portraits/shadow.jpg" width="140"/> | <img src="cast-bible/portraits/shinobi.jpg" width="140"/> | <img src="cast-bible/portraits/miyu.jpg" width="140"/> | <img src="cast-bible/portraits/chloe.jpg" width="140"/> |
 | *Stoic Beta Enforcer* | *Suave Protector* | *Secret Mastermind* | *Theatrical Drama Queen* | *Shy Sweetheart* |
 
 ### 2. Spatial Continuity & Set Design (`set-design/environments.md`)
@@ -59,7 +59,7 @@ To prevent generative backgrounds from shifting mid-scene, I generated **3 empty
 
 | `@LivingRoom` | `@Hallway` | `@DiningArea` |
 | :---: | :---: | :---: |
-| <img src="set-design/sets/livingroom.png" width="200"/> | <img src="set-design/sets/hallway.png" width="200"/> | <img src="set-design/sets/diningarea.png" width="200"/> |
+| <img src="set-design/sets/livingroom.jpg" width="200"/> | <img src="set-design/sets/hallway.jpg" width="200"/> | <img src="set-design/sets/diningarea.jpg" width="200"/> |
 | *Main Stage (Ep. 1 & 2)* | *Standoffs (Ep. 2 & 3)* | *Chaos Zone (Ep. 2)* |
 
 
