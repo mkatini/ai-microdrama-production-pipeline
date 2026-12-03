@@ -10,3 +10,6 @@ Generated as **empty rooms (no animals, no people)** at **9:16 vertical** to pre
 
 * **`@DiningArea`**
   > `Vertical interior shot of a warm home dining area adjacent to a living room, featuring a dark wood dining table, upholstered dining chairs, a woven rug, and dramatic afternoon window light casting long shadows. Empty room, no animals, no people, 35mm film grain, ultra-realistic, 9:16 vertical.`
+
+* **`@Bedroom`**
+  > `Vertical interior shot of a cozy, stylish modern Nairobi bedroom at night, featuring a plush king-size bed with crisp dark grey duvet and white pillows, warm bedside lamp casting soft golden chiaroscuro shadows, wooden floorboards, and sheer curtains with cool moonlight filtering through. Empty room, no animals, no people, 35mm film grain, ultra-realistic, 9:16 vertical.`
