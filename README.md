@@ -2,8 +2,8 @@
 
 **A serialized 9:16 vertical comedy-drama powered by generative video, synthetic asset consistency, and multi-tool audio engineering.**
 
-📺 **Watch the Full 3-Episode Arc:** [TikTok (@mercykatini)](https://tiktok.com)  
-🛠️ **Tech Stack:** Google Flow (Veo 3.1 + Imagen), ElevenLabs, CapCut
+📺 **Watch the Full 4-Episode Arc:** [TikTok (@mercykatini)](https://tiktok.com)  
+🛠️ **Tech Stack:** Google Flow (Veo 3.1 + Imagen), ElevenLabs, CapCut Desktop
 
 ---
 
@@ -19,6 +19,8 @@ Rather than relying on one-off prompts, this repository documents an **end-to-en
 1. **Episode 1: *The Velvet Throne*** — Alpha boss Tchalla oversees the compound while diva Zoya stages a hostile takeover of innocent Klaus's sunbeam.
 2. **Episode 2: *The Shoulder Heist*** — Shinobi drops his "clueless" act and uses chaotic Maximilian and dramatic Miyu as a distraction to claim the human's shoulder.
 3. **Episode 3: *Honor Among Aristocats*** — Aloof tuxedo Louie faces off against enforcer Pepper Jack in the hallway until suave protector Shadow intervenes.
+4. **Episode 4: *The Edge of the Mattress*** — All 10 cats hijack a king-size bed at night, leaving their exhausted owner balanced on two inches of mattress while Zoya delivers a midnight paw nudge.
+
 
 ---
 
@@ -57,10 +59,10 @@ To prevent generative backgrounds from shifting mid-scene, I generated **3 empty
 
 ### 🏛️ The Sets (`@Set` Ingredients)
 
-| `@LivingRoom` | `@Hallway` | `@DiningArea` |
-| :---: | :---: | :---: |
-| <img src="set-design/sets/livingroom.jpg" width="200"/> | <img src="set-design/sets/hallway.jpg" width="200"/> | <img src="set-design/sets/diningroom.jpg" width="200"/> |
-| *Main Stage (Ep. 1 & 2)* | *Standoffs (Ep. 2 & 3)* | *Chaos Zone (Ep. 2)* |
+| `@LivingRoom` | `@Hallway` | `@DiningArea` | `@Bedroom` |
+| :---: | :---: | :---: | :---: |
+| <img src="set-design/sets/livingroom.png" width="160"/> | <img src="set-design/sets/hallway.png" width="160"/> | <img src="set-design/sets/diningarea.png" width="160"/> | <img src="set-design/sets/bedroom.png" width="160"/> |
+| *Main Stage (Ep. 1 & 2)* | *Standoffs (Ep. 2 & 3)* | *Chaos Zone (Ep. 2)* | *10-Cat Takeover (Ep. 4)* |
 
 
 ## 🧪 Iterative Production Log (Challenges & Engineering Fixes)
@@ -71,6 +73,8 @@ To prevent generative backgrounds from shifting mid-scene, I generated **3 empty
 | **Ep. 1 & 2** | Abrupt cuts and unfinished animal actions (jumping/curling mid-frame). | Cramming entrance + action + reaction into a single 6s prompt rushed motion curves. | Introduced **Bridge Clips** (e.g., hallway-to-sofa tracking), **Match-on-Action** setups, and Flow's **Extend** tool with silent room-tone prompts. |
 | **Ep. 2: *The Shoulder Heist*** | Voiceover felt disconnected from closed-mouth feline visuals. | Silent video clips lacked acoustic framing to signal internal thoughts vs. spoken lip-sync. | Upgraded Ep. 3 prompts to emphasize **eye/ear micro-expressions** (slow blinks, flattened ears, narrowed glares) paired with subtle **10–15% vocal reverb** in CapCut to frame lines as **telepathic inner monologue**. |
 | **Ep. 3: *Honor Among Aristocats*** | Cats initially rendered at human-scale proportions inside hallway shots. | Human cinema terms (`"over-the-shoulder"`) biased Veo's spatial scaling upward. | Replaced human framing terms with **floor-level camera cues** (`"inches above wooden floorboards"`) and **architectural scale anchors** (`"baseboards"`, `"bottom of doorway"`, `"small domestic cat"`). |
+| **Ep. 4: *The Edge of the Mattress*** | Rendering all 10 cats + 1 human on a single bed within Flow's 3-Ingredient cap; trailing audio outlasting final clip. | Ingredient cap allows max 2 cat refs + 1 set; voiceover line extended ~1.5s past action end. | Anchored `@Tchalla` + `@Zoya` + `@Bedroom` while enumerating the remaining 8 cats by coat pattern; used **Extend** for sleep settle and CapCut Desktop **Freeze Frame** to align final audio tail. |
+
 
 ---
 
