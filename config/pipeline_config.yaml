@@ -1,0 +1,9 @@
+﻿project:
+  name: "Blood & Redemption"
+  aspect_ratio: "9:16"
+  clip_duration_sec: 5
+  gemini_model: "gemini-3.5-flash-lite"
+
+style:
+  global_header: "Cinematic neo-noir vampire thriller, photorealistic live-action film look, shallow depth of field, rich dark shadows with warm amber highlights, 35mm film grain, 9:16 vertical."
+  negative_constraints: "no text overlays, no watermarks, no warped hands, no extra limbs, no character morphing, no sudden camera flipping"

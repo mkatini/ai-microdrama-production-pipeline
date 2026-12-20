@@ -1,0 +1,97 @@
+{
+  "project": "Blood & Redemption",
+  "episode": "EP01_Part1",
+  "aspect_ratio": "9:16",
+  "global_style_header": "Cinematic neo-noir vampire thriller, photorealistic live-action film look, shallow depth of field, rich dark shadows with warm amber highlights, 35mm film grain, 9:16 vertical.",
+  "clips": [
+    {
+      "clip_id": "P1_C01",
+      "title": "The Predator in the City",
+      "duration_sec": 5,
+      "env_ref": "ENV_01",
+      "char_refs": [
+        "Julian"
+      ],
+      "blocking": "Single subject, medium close-up, walking steadily forward through a crowded neon-lit urban street, looking straight ahead with quiet confidence.",
+      "video_prompt": "Cinematic 9:16 shot of a handsome man in a dark tailored coat walking through a vibrant, rain-slicked city street at night, neon lights reflecting off the pavement, shallow depth of field, slow motion, photorealistic live-action.",
+      "audio": {
+        "vo_track": {
+          "speaker": "Julian",
+          "delivery": "Smooth, internal, confident",
+          "in_sec": 0.5,
+          "out_sec": 4.5,
+          "line": "She thinks tonight is her big break. She has no idea what I built for her."
+        },
+        "sfx": "Faint distant music, low urban traffic hum, footsteps on wet concrete"
+      },
+      "edit_note": "Hard cut to upscale lounge interior"
+    },
+    {
+      "clip_id": "P1_C02",
+      "title": "The Toasted Success",
+      "duration_sec": 5,
+      "env_ref": "ENV_02",
+      "char_refs": [
+        "Julian"
+      ],
+      "blocking": "Single subject, close-up, sitting at an upscale dimly lit bar counter, smiling warmly as he raises a glass in a toast to someone off-screen.",
+      "video_prompt": "Close-up of a charismatic man smiling genuinely in a luxurious, amber-lit lounge, holding a crystal glass of red wine, bokeh background of high-end nightlife, rich shadows, 35mm film look.",
+      "audio": {
+        "vo_track": {
+          "speaker": "Julian",
+          "delivery": "Warm, affectionate, completely at ease",
+          "in_sec": 0.5,
+          "out_sec": 4.5,
+          "line": "To her success. Finally, everything is falling into place."
+        },
+        "sfx": "Muted cocktail glass clinking, soft ambient lounge chatter"
+      },
+      "edit_note": "Match cut on movement of the wine glass"
+    },
+    {
+      "clip_id": "P1_C03",
+      "title": "The Poisoned Bottle",
+      "duration_sec": 5,
+      "env_ref": "ENV_02",
+      "char_refs": [
+        "Julian",
+        "Bartender"
+      ],
+      "blocking": "Two-shot framed from behind the bar. Bartender places a dark glass wine bottle on the counter to the right; Julian's hand reaches in from the left to touch it.",
+      "video_prompt": "Macro insert shot of a dark glass wine bottle being placed on a polished marble bar by a shadowy bartender, a sleek hand with pale fingers gripping the neck of the bottle, low-key lighting, ominous amber glow.",
+      "audio": {
+        "vo_track": {
+          "speaker": "Julian",
+          "delivery": "Ominous realization, retrospective",
+          "in_sec": 0.5,
+          "out_sec": 4.5,
+          "line": "If I wasn't so blinded by happiness... I might have felt the trap closing."
+        },
+        "sfx": "Heavy glass thud on wood, a subtle metallic chime undertone"
+      },
+      "edit_note": "Cross dissolve to final sip"
+    },
+    {
+      "clip_id": "P1_C04",
+      "title": "The Fatal Sip",
+      "duration_sec": 5,
+      "env_ref": "ENV_02",
+      "char_refs": [
+        "Julian"
+      ],
+      "blocking": "Single subject, extreme close-up on Julian's face as he brings a glass of dark red wine to his lips and takes a slow sip, eyes closing in momentary euphoria.",
+      "video_prompt": "Extreme close-up of a man's lips drinking dark red wine from a crystal glass, his eyes closing in blissful ignorance, dramatic side-lighting casting deep shadows across his cheekbones, ultra-detailed photorealistic skin texture.",
+      "audio": {
+        "vo_track": {
+          "speaker": "Julian",
+          "delivery": "Soft, fading into suspense",
+          "in_sec": 0.5,
+          "out_sec": 4.5,
+          "line": "And just like that... the immortal falls."
+        },
+        "sfx": "Swallowing sound, heartbeat slowing down drastically, deep bass drone"
+      },
+      "edit_note": "Fade to black with a sharp audio cut"
+    }
+  ]
+}
